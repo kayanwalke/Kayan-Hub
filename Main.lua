@@ -360,6 +360,9 @@ local LANGS = {
 		fbNoHttp = "Your executor does not support HTTP requests.",
 		fbSuccess = "Thanks! Feedback sent.",
 		fbError = "Could not send right now. Try again later.",
+		replyFromOwner = "Reply from Owner",
+		replyDismiss = "Got it",
+		replyToastTitle = "New Reply from Owner",
 		unloadTitle = "Unload {title}?",
 		unloadBody = "This will close and remove the menu.",
 		unloadBodyTool = "This will close and remove the menu, and clean up any Teleport Tool.",
@@ -420,6 +423,9 @@ local LANGS = {
 		fbNoHttp = "Tu ejecutor no admite solicitudes HTTP.",
 		fbSuccess = "¡Gracias! Comentario enviado.",
 		fbError = "No se pudo enviar. Inténtalo más tarde.",
+		replyFromOwner = "Respuesta del creador",
+		replyDismiss = "Entendido",
+		replyToastTitle = "Nueva respuesta del creador",
 		unloadTitle = "¿Cerrar {title}?",
 		unloadBody = "Esto cerrará y quitará el menú.",
 		unloadBodyTool = "Esto quitará el menú y la herramienta de teletransporte.",
@@ -480,6 +486,9 @@ local LANGS = {
 		fbNoHttp = "Seu executor não suporta requisições HTTP.",
 		fbSuccess = "Obrigado! Feedback enviado.",
 		fbError = "Não foi possível enviar. Tente mais tarde.",
+		replyFromOwner = "Resposta do criador",
+		replyDismiss = "Entendi",
+		replyToastTitle = "Nova resposta do criador",
 		unloadTitle = "Descarregar {title}?",
 		unloadBody = "Isso vai fechar e remover o menu.",
 		unloadBodyTool = "Isso vai remover o menu e a ferramenta de teleporte.",
@@ -540,6 +549,9 @@ local LANGS = {
 		fbNoHttp = "Votre exécuteur ne gère pas HTTP.",
 		fbSuccess = "Merci ! Avis envoyé.",
 		fbError = "Envoi impossible. Réessayez plus tard.",
+		replyFromOwner = "Réponse du créateur",
+		replyDismiss = "Compris",
+		replyToastTitle = "Nouvelle réponse du créateur",
 		unloadTitle = "Fermer {title} ?",
 		unloadBody = "Cela fermera et supprimera le menu.",
 		unloadBodyTool = "Cela retirera le menu et l’outil de téléportation.",
@@ -600,6 +612,9 @@ local LANGS = {
 		fbNoHttp = "Dein Executor unterstützt kein HTTP.",
 		fbSuccess = "Danke! Feedback gesendet.",
 		fbError = "Senden fehlgeschlagen. Später erneut versuchen.",
+		replyFromOwner = "Antwort vom Ersteller",
+		replyDismiss = "Verstanden",
+		replyToastTitle = "Neue Antwort vom Ersteller",
 		unloadTitle = "{title} schließen?",
 		unloadBody = "Dies schließt und entfernt das Menü.",
 		unloadBodyTool = "Dies entfernt das Menü und das Teleport-Tool.",
@@ -660,6 +675,9 @@ local LANGS = {
 		fbNoHttp = "Ваш экзекутор не поддерживает HTTP.",
 		fbSuccess = "Спасибо! Отзыв отправлен.",
 		fbError = "Не удалось отправить. Попробуйте позже.",
+		replyFromOwner = "Ответ от автора",
+		replyDismiss = "Понятно",
+		replyToastTitle = "Новый ответ от автора",
 		unloadTitle = "Выгрузить {title}?",
 		unloadBody = "Это закроет и удалит меню.",
 		unloadBodyTool = "Это удалит меню и предмет телепорта.",
@@ -720,6 +738,9 @@ local LANGS = {
 		fbNoHttp = "Executor HTTP desteklemiyor.",
 		fbSuccess = "Teşekkürler! Gönderildi.",
 		fbError = "Gönderilemedi. Sonra tekrar dene.",
+		replyFromOwner = "Yapımcıdan Yanıt",
+		replyDismiss = "Anladım",
+		replyToastTitle = "Yapımcıdan yeni yanıt",
 		unloadTitle = "{title} kapatılsın mı?",
 		unloadBody = "Menü kapatılıp kaldırılacak.",
 		unloadBodyTool = "Menü ve ışınlanma aracı kaldırılacak.",
@@ -780,6 +801,9 @@ local LANGS = {
 		fbNoHttp = "Executor tidak mendukung HTTP.",
 		fbSuccess = "Terima kasih! Masukan terkirim.",
 		fbError = "Gagal mengirim. Coba lagi nanti.",
+		replyFromOwner = "Balasan dari Pemilik",
+		replyDismiss = "Mengerti",
+		replyToastTitle = "Balasan baru dari Pemilik",
 		unloadTitle = "Tutup {title}?",
 		unloadBody = "Ini akan menutup dan menghapus menu.",
 		unloadBodyTool = "Ini akan menghapus menu dan alat teleport.",
@@ -840,6 +864,9 @@ local LANGS = {
 		fbNoHttp = "Executor không hỗ trợ HTTP.",
 		fbSuccess = "Cảm ơn! Đã gửi góp ý.",
 		fbError = "Không gửi được. Thử lại sau.",
+		replyFromOwner = "Phản hồi từ chủ sở hữu",
+		replyDismiss = "Đã hiểu",
+		replyToastTitle = "Phản hồi mới từ chủ sở hữu",
 		unloadTitle = "Gỡ {title}?",
 		unloadBody = "Menu sẽ bị đóng và xoá.",
 		unloadBodyTool = "Menu và công cụ dịch chuyển sẽ bị xoá.",
@@ -900,6 +927,9 @@ local LANGS = {
 		fbNoHttp = "Hindi sinusuportahan ang HTTP sa executor.",
 		fbSuccess = "Salamat! Naipadala na.",
 		fbError = "Hindi maipadala ngayon. Subukan mamaya.",
+		replyFromOwner = "Sagot mula sa May-ari",
+		replyDismiss = "Sige",
+		replyToastTitle = "Bagong sagot mula sa May-ari",
 		unloadTitle = "Isara ang {title}?",
 		unloadBody = "Isasara at aalisin nito ang menu.",
 		unloadBodyTool = "Aalisin nito ang menu at teleport tool.",
@@ -960,6 +990,9 @@ local LANGS = {
 		fbNoHttp = "المشغل لا يدعم طلبات HTTP.",
 		fbSuccess = "شكراً! تم إرسال ملاحظتك.",
 		fbError = "تعذر الإرسال الآن. حاول لاحقاً.",
+		replyFromOwner = "رد من المالك",
+		replyDismiss = "حسناً",
+		replyToastTitle = "رد جديد من المالك",
 		unloadTitle = "إغلاق {title}؟",
 		unloadBody = "سيتم إغلاق وإزالة القائمة.",
 		unloadBodyTool = "سيتم إزالة القائمة وأداة الانتقال.",
@@ -1020,6 +1053,9 @@ local LANGS = {
 		fbNoHttp = "आपका एग्ज़ीक्यूटर HTTP सपोर्ट नहीं करता।",
 		fbSuccess = "धन्यवाद! फ़ीडबैक भेजा गया।",
 		fbError = "अभी नहीं भेजा जा सका। बाद में प्रयास करें।",
+		replyFromOwner = "ओनर का जवाब",
+		replyDismiss = "समझ गया",
+		replyToastTitle = "ओनर का नया जवाब",
 		unloadTitle = "{title} बंद करें?",
 		unloadBody = "यह मेन्यू बंद करके हटा देगा।",
 		unloadBodyTool = "यह मेन्यू और टेलीपोर्ट टूल हटा देगा।",
@@ -1080,6 +1116,9 @@ local LANGS = {
 		fbNoHttp = "HTTPリクエスト未対応です。",
 		fbSuccess = "送信しました！ありがとう。",
 		fbError = "送信できませんでした。後で再試行してください。",
+		replyFromOwner = "作者からの返信",
+		replyDismiss = "了解",
+		replyToastTitle = "作者から新しい返信",
 		unloadTitle = "{title}を閉じますか？",
 		unloadBody = "メニューを閉じて削除します。",
 		unloadBodyTool = "メニューとテレポートツールを削除します。",
@@ -1140,6 +1179,9 @@ local LANGS = {
 		fbNoHttp = "HTTP 요청을 지원하지 않습니다.",
 		fbSuccess = "감사합니다! 전송되었습니다.",
 		fbError = "전송 실패. 나중에 다시 시도하세요.",
+		replyFromOwner = "제작자의 답변",
+		replyDismiss = "확인",
+		replyToastTitle = "제작자의 새 답변",
 		unloadTitle = "{title} 닫기?",
 		unloadBody = "메뉴를 닫고 제거합니다.",
 		unloadBodyTool = "메뉴와 텔레포트 도구를 제거합니다.",
@@ -1200,6 +1242,9 @@ local LANGS = {
 		fbNoHttp = "当前执行器不支持 HTTP 请求。",
 		fbSuccess = "感谢！反馈已发送。",
 		fbError = "发送失败，请稍后重试。",
+		replyFromOwner = "作者回复",
+		replyDismiss = "知道了",
+		replyToastTitle = "收到作者的新回复",
 		unloadTitle = "卸载 {title}？",
 		unloadBody = "这将关闭并移除菜单。",
 		unloadBodyTool = "这将移除菜单和传送工具。",
@@ -1260,6 +1305,9 @@ local LANGS = {
 		fbNoHttp = "ตัวรันไม่รองรับคำขอ HTTP",
 		fbSuccess = "ขอบคุณ! ส่งเรียบร้อยแล้ว",
 		fbError = "ส่งไม่ได้ ลองใหม่อีกครั้ง",
+		replyFromOwner = "คำตอบจากเจ้าของ",
+		replyDismiss = "เข้าใจแล้ว",
+		replyToastTitle = "มีคำตอบใหม่จากเจ้าของ",
 		unloadTitle = "ปิด {title}?",
 		unloadBody = "จะปิดและลบเมนูนี้",
 		unloadBodyTool = "จะลบเมนูและไอเท็มเทเลพอร์ต",
@@ -4097,10 +4145,119 @@ do
 	fbStatus.LayoutOrder = 914
 	fbStatus.Parent = content
 
+	-- Owner Reply Banner (shown at top of panel when an unread reply exists)
+	local replyCard = Instance.new("Frame")
+	replyCard.Name = "OwnerReplyCard"
+	replyCard.Size = UDim2.new(1, 0, 0, 56)
+	replyCard.BackgroundColor3 = activeTheme.rowBg
+	replyCard.BackgroundTransparency = 0.08
+	replyCard.BorderSizePixel = 0
+	replyCard.Visible = false
+	replyCard.LayoutOrder = -1
+	replyCard.Parent = content
+	pcall(function() replyCard.AutomaticSize = Enum.AutomaticSize.Y end)
+	Instance.new("UICorner", replyCard).CornerRadius = UDim.new(0, 8)
+	local replyStroke = Instance.new("UIStroke")
+	replyStroke.Color = activeTheme.tpAccent
+	replyStroke.Thickness = 1.2
+	replyStroke.Transparency = 0.35
+	replyStroke.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+	replyStroke.Parent = replyCard
+	local replyPad = Instance.new("UIPadding")
+	replyPad.PaddingTop = UDim.new(0, 8)
+	replyPad.PaddingBottom = UDim.new(0, 8)
+	replyPad.PaddingLeft = UDim.new(0, 10)
+	replyPad.PaddingRight = UDim.new(0, 10)
+	replyPad.Parent = replyCard
+	local replyLayout = Instance.new("UIListLayout")
+	replyLayout.SortOrder = Enum.SortOrder.LayoutOrder
+	replyLayout.Padding = UDim.new(0, 4)
+	replyLayout.Parent = replyCard
+
+	local replyTopRow = Instance.new("Frame")
+	replyTopRow.Size = UDim2.new(1, 0, 0, 18)
+	replyTopRow.BackgroundTransparency = 1
+	replyTopRow.LayoutOrder = 1
+	replyTopRow.Parent = replyCard
+	local replyTitleLbl = Instance.new("TextLabel")
+	replyTitleLbl.Size = UDim2.new(1, -64, 1, 0)
+	replyTitleLbl.BackgroundTransparency = 1
+	replyTitleLbl.Text = tr("replyFromOwner")
+	replyTitleLbl.TextColor3 = activeTheme.tpAccent
+	replyTitleLbl.TextSize = 11
+	replyTitleLbl.Font = Enum.Font.GothamBold
+	replyTitleLbl.TextXAlignment = Enum.TextXAlignment.Left
+	replyTitleLbl.TextTruncate = Enum.TextTruncate.AtEnd
+	replyTitleLbl.Parent = replyTopRow
+	local replyDismissBtn = Instance.new("TextButton")
+	replyDismissBtn.Name = "DismissReplyBtn"
+	replyDismissBtn.Size = UDim2.fromOffset(58, 18)
+	replyDismissBtn.Position = UDim2.new(1, -58, 0, 0)
+	replyDismissBtn.BackgroundColor3 = activeTheme.tpAccent
+	replyDismissBtn.Text = tr("replyDismiss")
+	replyDismissBtn.TextColor3 = activeTheme.tpAccentText
+	replyDismissBtn.TextSize = 10
+	replyDismissBtn.Font = Enum.Font.GothamBold
+	replyDismissBtn.BorderSizePixel = 0
+	replyDismissBtn.Parent = replyTopRow
+	Instance.new("UICorner", replyDismissBtn).CornerRadius = UDim.new(0, 5)
+
+	local replyOrigLbl = Instance.new("TextLabel")
+	replyOrigLbl.Size = UDim2.new(1, 0, 0, 14)
+	replyOrigLbl.BackgroundTransparency = 1
+	replyOrigLbl.Text = ""
+	replyOrigLbl.TextColor3 = activeTheme.textMuted
+	replyOrigLbl.TextSize = 10
+	replyOrigLbl.Font = Enum.Font.Gotham
+	replyOrigLbl.TextWrapped = true
+	replyOrigLbl.TextXAlignment = Enum.TextXAlignment.Left
+	replyOrigLbl.TextYAlignment = Enum.TextYAlignment.Top
+	replyOrigLbl.Visible = false
+	replyOrigLbl.LayoutOrder = 2
+	replyOrigLbl.Parent = replyCard
+	pcall(function() replyOrigLbl.AutomaticSize = Enum.AutomaticSize.Y end)
+
+	local replyBodyLbl = Instance.new("TextLabel")
+	replyBodyLbl.Size = UDim2.new(1, 0, 0, 16)
+	replyBodyLbl.BackgroundTransparency = 1
+	replyBodyLbl.Text = ""
+	replyBodyLbl.TextColor3 = activeTheme.textPrimary
+	replyBodyLbl.TextSize = 11
+	replyBodyLbl.Font = Enum.Font.Gotham
+	replyBodyLbl.TextWrapped = true
+	replyBodyLbl.TextXAlignment = Enum.TextXAlignment.Left
+	replyBodyLbl.TextYAlignment = Enum.TextYAlignment.Top
+	replyBodyLbl.LayoutOrder = 3
+	replyBodyLbl.Parent = replyCard
+	pcall(function() replyBodyLbl.AutomaticSize = Enum.AutomaticSize.Y end)
+
+	local activeReplyTs = ""
+	local function refreshReplyTheme(t)
+		replyCard.BackgroundColor3 = t.rowBg
+		replyStroke.Color = t.tpAccent
+		replyTitleLbl.TextColor3 = t.tpAccent
+		replyDismissBtn.BackgroundColor3 = t.tpAccent
+		replyDismissBtn.TextColor3 = t.tpAccentText
+		replyOrigLbl.TextColor3 = t.textMuted
+		replyBodyLbl.TextColor3 = t.textPrimary
+	end
+	replyDismissBtn.Activated:Connect(function()
+		replyCard.Visible = false
+		if activeReplyTs ~= "" then
+			pcall(function()
+				if type(writefile) ~= "function" then return end
+				local data = readKayanConfig()
+				data.seenReplyAt = activeReplyTs
+				writefile(CONFIG_FILE_NAME, configHttpService:JSONEncode(data))
+			end)
+		end
+	end)
+
 	updateFeedbackTheme = function(t)
 		fbSendBtn.BackgroundColor3 = t.tpAccent
 		fbSendBtn.TextColor3 = t.tpAccentText
 		refreshCategoryBtns()
+		refreshReplyTheme(t)
 	end
 	local lastFeedbackTime = 0
 	local sendingFeedback = false
@@ -4111,8 +4268,11 @@ do
 		catBtns.other.Text = tr("catOther")
 		fbBox.PlaceholderText = tr("fbPlaceholder")
 		fbSendBtn.Text = sendingFeedback and tr("fbSending") or tr("fbSend")
+		replyTitleLbl.Text = tr("replyFromOwner")
+		replyDismissBtn.Text = tr("replyDismiss")
 	end)
 	refreshCategoryBtns()
+	refreshReplyTheme(activeTheme)
 
 	local function fbJsonEscape(str)
 		str = tostring(str or "")
@@ -4181,6 +4341,61 @@ do
 				fbStatus.Text = tr("fbError")
 				fbStatus.TextColor3 = Color3.fromRGB(248, 113, 113)
 			end
+		end)
+	end)
+
+	-- Check once on load if the owner replied to this player's feedback
+	spawn(function()
+		wait(0.6)
+		if not screenGui.Parent then return end
+		local httpFn = (syn and syn.request) or (http and http.request) or http_request or request or (fluxus and fluxus.request)
+		local uidNum = math.floor(tonumber(player.UserId) or 0)
+		if not httpFn or uidNum <= 0 then return end
+		local replyUrl = "https://firestore.googleapis.com/v1/projects/gen-lang-client-0156856326/databases/ai-studio-kayanhubstudio-ec9e21d7-e441-4db1-9438-97ef1c4a87bd/documents/feedbackReplies/u_" .. string.format("%.0f", uidNum) .. "?key=AIzaSyCwZqX3Z4Dbv7lShgDrCZ4rnWp4pq2ibs8"
+		local ok, res = pcall(function()
+			return httpFn({
+				Url = replyUrl,
+				Method = "GET",
+			})
+		end)
+		local code = ok and res and (tonumber(res.StatusCode or res.status_code or 0) or 0) or 0
+		if code < 200 or code >= 300 then return end
+		local rawBody = tostring((res and (res.Body or res.body)) or "")
+		if #rawBody == 0 then return end
+		local okDec, decoded = pcall(function()
+			return configHttpService:JSONDecode(rawBody)
+		end)
+		if not okDec or type(decoded) ~= "table" or type(decoded.fields) ~= "table" then return end
+		local fields = decoded.fields
+		local replyText = fields.reply and fields.reply.stringValue or ""
+		if type(replyText) ~= "string" or #replyText == 0 then return end
+		local origText = fields.originalMessage and fields.originalMessage.stringValue or ""
+		local replyTs = (fields.updatedAt and fields.updatedAt.timestampValue) or decoded.updateTime or ""
+		if type(replyTs) ~= "string" then replyTs = "" end
+		local savedCfg = readKayanConfig()
+		if replyTs ~= "" and type(savedCfg.seenReplyAt) == "string" and savedCfg.seenReplyAt == replyTs then return end
+		if not screenGui.Parent then return end
+		activeReplyTs = replyTs
+		replyBodyLbl.Text = replyText
+		if type(origText) == "string" and #origText > 0 then
+			replyOrigLbl.Text = '"' .. origText .. '"'
+			replyOrigLbl.Visible = true
+		else
+			replyOrigLbl.Visible = false
+		end
+		local estLines = math.max(1, math.ceil(#replyText / 34))
+		if replyOrigLbl.Visible then estLines = estLines + math.max(1, math.ceil(#origText / 38)) end
+		replyBodyLbl.Size = UDim2.new(1, 0, 0, math.max(16, math.ceil(#replyText / 34) * 14))
+		replyCard.Size = UDim2.new(1, 0, 0, 42 + estLines * 14)
+		refreshReplyTheme(activeTheme)
+		replyCard.Visible = true
+		pcall(function()
+			local toastText = #replyText > 80 and (string.sub(replyText, 1, 77) .. "...") or replyText
+			StarterGui:SetCore("SendNotification", {
+				Title = tr("replyToastTitle"),
+				Text = toastText,
+				Duration = 6,
+			})
 		end)
 	end)
 end
